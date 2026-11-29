@@ -2,47 +2,8 @@
   "user": {
     "contributionsCollection": {
       "contributionCalendar": {
-        "totalContributions": 4074,
+        "totalContributions": 4082,
         "weeks": [
-          {
-            "contributionDays": [
-              {
-                "contributionCount": 7,
-                "date": "2025-11-23",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 3,
-                "date": "2025-11-24",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 3,
-                "date": "2025-11-25",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 8,
-                "date": "2025-11-26",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 8,
-                "date": "2025-11-27",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 11,
-                "date": "2025-11-28",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 1,
-                "date": "2025-11-29",
-                "contributionLevel": "FIRST_QUARTILE"
-              }
-            ]
-          },
           {
             "contributionDays": [
               {
@@ -2065,8 +2026,17 @@
                 "contributionLevel": "SECOND_QUARTILE"
               },
               {
-                "contributionCount": 0,
+                "contributionCount": 8,
                 "date": "2026-11-28",
+                "contributionLevel": "FIRST_QUARTILE"
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "date": "2026-11-29",
                 "contributionLevel": "NONE"
               }
             ]
