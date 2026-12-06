@@ -2,47 +2,8 @@
   "user": {
     "contributionsCollection": {
       "contributionCalendar": {
-        "totalContributions": 4084,
+        "totalContributions": 4093,
         "weeks": [
-          {
-            "contributionDays": [
-              {
-                "contributionCount": 2,
-                "date": "2025-11-30",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 24,
-                "date": "2025-12-01",
-                "contributionLevel": "THIRD_QUARTILE"
-              },
-              {
-                "contributionCount": 33,
-                "date": "2025-12-02",
-                "contributionLevel": "THIRD_QUARTILE"
-              },
-              {
-                "contributionCount": 36,
-                "date": "2025-12-03",
-                "contributionLevel": "FOURTH_QUARTILE"
-              },
-              {
-                "contributionCount": 34,
-                "date": "2025-12-04",
-                "contributionLevel": "THIRD_QUARTILE"
-              },
-              {
-                "contributionCount": 33,
-                "date": "2025-12-05",
-                "contributionLevel": "THIRD_QUARTILE"
-              },
-              {
-                "contributionCount": 28,
-                "date": "2025-12-06",
-                "contributionLevel": "THIRD_QUARTILE"
-              }
-            ]
-          },
           {
             "contributionDays": [
               {
@@ -2065,8 +2026,17 @@
                 "contributionLevel": "SECOND_QUARTILE"
               },
               {
-                "contributionCount": 0,
+                "contributionCount": 9,
                 "date": "2026-12-05",
+                "contributionLevel": "FIRST_QUARTILE"
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "date": "2026-12-06",
                 "contributionLevel": "NONE"
               }
             ]
