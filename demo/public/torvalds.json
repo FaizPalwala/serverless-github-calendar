@@ -2,47 +2,8 @@
   "user": {
     "contributionsCollection": {
       "contributionCalendar": {
-        "totalContributions": 3952,
+        "totalContributions": 3960,
         "weeks": [
-          {
-            "contributionDays": [
-              {
-                "contributionCount": 3,
-                "date": "2025-12-07",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 2,
-                "date": "2025-12-08",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 10,
-                "date": "2025-12-09",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 10,
-                "date": "2025-12-10",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 8,
-                "date": "2025-12-11",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 6,
-                "date": "2025-12-12",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 13,
-                "date": "2025-12-13",
-                "contributionLevel": "SECOND_QUARTILE"
-              }
-            ]
-          },
           {
             "contributionDays": [
               {
@@ -2065,8 +2026,17 @@
                 "contributionLevel": "SECOND_QUARTILE"
               },
               {
-                "contributionCount": 0,
+                "contributionCount": 8,
                 "date": "2026-12-12",
+                "contributionLevel": "FIRST_QUARTILE"
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "date": "2026-12-13",
                 "contributionLevel": "NONE"
               }
             ]
