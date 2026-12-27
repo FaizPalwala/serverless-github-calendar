@@ -2,47 +2,8 @@
   "user": {
     "contributionsCollection": {
       "contributionCalendar": {
-        "totalContributions": 6282,
+        "totalContributions": 6283,
         "weeks": [
-          {
-            "contributionDays": [
-              {
-                "contributionCount": 1,
-                "date": "2025-12-21",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 2,
-                "date": "2025-12-22",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 11,
-                "date": "2025-12-23",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 29,
-                "date": "2025-12-24",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 25,
-                "date": "2025-12-25",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 64,
-                "date": "2025-12-26",
-                "contributionLevel": "FIRST_QUARTILE"
-              },
-              {
-                "contributionCount": 1,
-                "date": "2025-12-27",
-                "contributionLevel": "FIRST_QUARTILE"
-              }
-            ]
-          },
           {
             "contributionDays": [
               {
@@ -2065,8 +2026,17 @@
                 "contributionLevel": "FIRST_QUARTILE"
               },
               {
-                "contributionCount": 0,
+                "contributionCount": 1,
                 "date": "2026-12-26",
+                "contributionLevel": "FIRST_QUARTILE"
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "date": "2026-12-27",
                 "contributionLevel": "NONE"
               }
             ]
@@ -2074,7 +2044,7 @@
         ],
         "streaks": {
           "currentStreak": 0,
-          "longestStreak": 190
+          "longestStreak": 183
         }
       }
     }
