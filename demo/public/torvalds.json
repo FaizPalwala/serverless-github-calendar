@@ -2,7 +2,7 @@
   "user": {
     "contributionsCollection": {
       "contributionCalendar": {
-        "totalContributions": 4105,
+        "totalContributions": 4072,
         "weeks": [
           {
             "contributionDays": [
@@ -2037,6 +2037,11 @@
               {
                 "contributionCount": 0,
                 "date": "2026-12-27",
+                "contributionLevel": "NONE"
+              },
+              {
+                "contributionCount": 0,
+                "date": "2026-12-28",
                 "contributionLevel": "NONE"
               }
             ]
